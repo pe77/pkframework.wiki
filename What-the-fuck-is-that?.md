@@ -17,4 +17,4 @@ The core platform is open source and free to use for any purpose, ever.
 
 > Only you need is love!
 
-[\>\>next step](https://github.com/pe77/pkframework/wiki/What-the-fuck-is-that%3F)
+[\>\>next step](https://github.com/pe77/pkframework/wiki/Installation)
