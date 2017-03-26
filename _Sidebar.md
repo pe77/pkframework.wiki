@@ -1,3 +1,3 @@
-- [What the hell is that?](https://github.com/pe77/pkframework/wiki/What-the-fuck-is-that%3F)
+- [Quick Start](https://github.com/pe77/pkframework/wiki/What-the-fuck-is-that%3F)
 - [Installation](https://github.com/pe77/pkframework/wiki/installation)
 - [Running](https://github.com/pe77/pkframework/wiki/running)
