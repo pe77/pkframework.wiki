@@ -1,2 +1,2 @@
 - [What the hell is that?](https://github.com/pe77/pkframework/wiki/What-the-fuck-is-that%3F)
-- [Installation](https://github.com/pe77/pkframework/wiki/install)
+- [Installation](https://github.com/pe77/pkframework/wiki/installation)
