@@ -6,7 +6,7 @@ Ok... This is a HTML5/Typescript Framework (phaser.io based).
 
 - __Simple__ _PK Framework takes care of development environment for you!_
 
-- __Easy to learn__  _Simplest to the most complex ones. Only to moves for test any sample in your machine_
+- __Easy to learn__  _Of the most simplest samples to the most complex ones_
 
 - __Extremely easy to install and start codding__ _Two instructions for your first test_
 
