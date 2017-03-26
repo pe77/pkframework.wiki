@@ -22,7 +22,7 @@ You can chose anoter template to running. [Click here](https://github.com/pe77/p
 
 > The parallax example is just to demonstrate __in action__. I recommend starting with the **basic** template. Do what you think is best.
 
-This is a collaborative project, any help is welcome. Follow us the project on github:
+This is a collaborative project, any help is welcome. Follow us on github:
 - [Core](https://github.com/pe77/pkframework)
 - [Examples](https://github.com/pe77/pkframework-examples)
 - [Client](https://github.com/pe77/pkframework-cli)
