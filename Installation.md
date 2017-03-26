@@ -6,4 +6,4 @@ $ npm install -g pkframe
 
 ...yeap. That's all.
 
-![\>\>next step](https://github.com/pe77/pkframework/wiki/Running)
+[\>\>next step](https://github.com/pe77/pkframework/wiki/Running)
