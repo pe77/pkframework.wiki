@@ -28,6 +28,8 @@ This is a collaborative project, any help is welcome. Follow us on github:
 - [Client](https://github.com/pe77/pkframework-cli)
 - [Assets](https://github.com/pe77/pkframework-assets)
 
+To see the other examples in more detail, [continue here](https://github.com/pe77/pkframework-examples/wiki).
+
 Any suggestions, contribution, question or send me some food?
 -------------------------------------------------------------
 - [@henrique.barbosa](http://twitter.com/henrique.barbosa)
